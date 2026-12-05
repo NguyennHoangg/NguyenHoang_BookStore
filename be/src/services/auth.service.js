@@ -72,6 +72,7 @@ const login = async (email, password) => {
 
     // Update last login time
     await updateLastLoginAt(account.accountid);
+    console.log(account);
     return account;
   } catch (error) {
     throw error;

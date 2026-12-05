@@ -1,6 +1,6 @@
 import Card from "../card/card";
 import formatPrice from "../../utils/format";
-import type { Book } from "../../api/book.api";
+import type { Book } from "../../interfaces/book.interface";
 import { ShoppingCartIcon, ShoppingBagIcon } from "@heroicons/react/24/outline";
 import { useNavigate } from "react-router-dom";
 

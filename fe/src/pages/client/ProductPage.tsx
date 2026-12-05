@@ -2,7 +2,8 @@ import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { ArrowDownIcon, ArrowsUpDownIcon } from "@heroicons/react/24/outline";
 
-import useBook, { type SortBy } from "../../hooks/useBookList";
+import useBook from "../../hooks/useBookList";
+import type { SortBy } from "../../interfaces/book.interface";
 import BookCardSkeleton from "../../components/skeleton/book-card-skeleton";
 import ErrorPage from "../ErrorPage";
 import Layout from "../../components/layout/Layout";

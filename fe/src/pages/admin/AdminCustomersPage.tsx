@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
-import { currencyVnd, customerSeeds, type Customer } from "./admin.data";
+import { currencyVnd, customerSeeds } from "./admin.data";
+import type { Customer } from "../../interfaces/admin.interface";
 
 const card: React.CSSProperties = { background: "#fff", borderRadius: 14, border: "1px solid #ece9e2", boxShadow: "0 1px 4px rgba(0,0,0,0.04)" };
 

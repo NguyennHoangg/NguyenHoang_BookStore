@@ -1,21 +1,5 @@
 import axiosClient from "./axiosClient";
-
-
-export interface Reviews{
-    fullname: string;
-    rating: number;
-    comment: string;
-    role: string;
-    avatar: string;
-    bookid: string;
-    title: string;
-    reviewid: string;
-};
-
-export interface ResponseGetReviews {
-    success: boolean;
-    data: Reviews[];
-}
+import type { ResponseGetReviews, Reviews } from "../interfaces/user.interface";
 
 export const userApi = {
     // axiosClient interceptor đã unwrap response.data

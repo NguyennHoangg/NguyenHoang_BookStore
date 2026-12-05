@@ -1,14 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 import bookApi from "../api/book.api";
-import type { Book, Category } from "../api/book.api";
-
-export type SortBy = "default" | "price_asc" | "price_desc" | "newest" | "title_asc";
-
-export interface BookFilters {
-  sortBy?: SortBy;
-  priceRange?: [number, number] | null;
-  rating?: number | null;
-}
+import type { Book, BookFilters, Category } from "../interfaces/book.interface";
 
 export default function useBook(categorySlug?: string, filters?: BookFilters) {
   const { sortBy = "default", priceRange = null, rating = null } = filters ?? {};

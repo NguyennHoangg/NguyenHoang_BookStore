@@ -1,5 +1,6 @@
 import { useDispatch, useSelector } from "react-redux";
-import authApi, { type LoginPayload, type RegisterPayload } from "../api/authApi";
+import authApi from "../api/authApi";
+import type { LoginPayload, RegisterPayload } from "../interfaces/auth.interface";
 import { loginStart, loginSuccess, loginFailure, logout as logoutAction } from "../redux/slices/authSlice";
 import type { RootState } from "../redux/store";
 

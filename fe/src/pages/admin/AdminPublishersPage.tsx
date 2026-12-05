@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react";
-import { buildId, publisherSeeds, type Publisher } from "./admin.data";
+import { buildId, publisherSeeds } from "./admin.data";
+import type { Publisher } from "../../interfaces/admin.interface";
 
 const empty = { name: "", headquarters: "", establishedYear: "", publishedTitles: "" };
 const card: React.CSSProperties = { background: "#fff", borderRadius: 14, border: "1px solid #ece9e2", boxShadow: "0 1px 4px rgba(0,0,0,0.04)" };

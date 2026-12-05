@@ -1,18 +1,5 @@
-import {createSlice, type PayloadAction} from "@reduxjs/toolkit";
-
-//interface CartItem
-export interface CartItem{
-    bookid: string;
-    quantity: number;
-    price: number;
-    title: string;
-}
-
-interface CartState{
-    items: CartItem[];
-    isLoading: boolean;
-    error: string | null;
-}
+import { createSlice, type PayloadAction } from "@reduxjs/toolkit";
+import type { CartItem, CartState } from "../../interfaces/cart.interface";
 
 //initialState - 
 const initialState: CartState = {
@@ -39,22 +26,22 @@ export const CartSlice = createSlice({
          * @param action - Payload chứa thông tin sản phẩm cần thêm
          */
         addToCart: (state: CartState, action: PayloadAction<CartItem>) => {
-            const {bookid, quantity, price, title} = action.payload;
-            const existingItem = state.items.find(item => item.bookid === bookid);
+            const {book, total, quantity} = action.payload;
+            const existingItem = state.items.find(item => item.book.bookid === book.bookid);
             if(existingItem) {
                 existingItem.quantity += quantity;
             }
             else{
-                state.items.push({bookid, quantity, price, title});
+                state.items.push({book, total, quantity});
             }
         },
         removeFromCart: (state, action: PayloadAction<string>) => {
             const bookid = action.payload;
-            state.items = state.items.filter(item => item.bookid !== bookid);
+            state.items = state.items.filter(item => item.book.bookid !== bookid);
         },
         updateQuantity: (state, action: PayloadAction<{bookid: string, quantity: number}>) => {
             const {bookid, quantity} = action.payload;
-            const existingItem = state.items.find(item => item.bookid === bookid);
+            const existingItem = state.items.find(item => item.book.bookid === bookid);
             if(existingItem) {
                 existingItem.quantity = quantity;
             }
@@ -63,7 +50,7 @@ export const CartSlice = createSlice({
             state.items = [];
         }
     }
-    
-    
-
 })
+
+export const { addToCart, removeFromCart, updateQuantity, clearCart } = CartSlice.actions;
+export default CartSlice.reducer;

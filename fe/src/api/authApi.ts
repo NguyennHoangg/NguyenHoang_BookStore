@@ -1,36 +1,5 @@
 import axiosClient from './axiosClient';
-
-// Định nghĩa các interfaces/types cho request và response
-export interface LoginPayload {
-  email: string;
-  password?: string;
-}
-
-export interface RegisterPayload {
-  identifier: "EMAIL" | "PHONE";
-  identifierValue: string;
-  password?: string;
-  fullName: string;
-}
-
-export interface AuthResponse {
-  success: boolean;
-  data: {
-    id: string | number;
-    email: string;
-    fullname: string;
-    role: string;
-    phone: string;
-    address: string;
-    dob: string;
-    gender: string;
-    isactive: boolean;
-  };
-  token: {
-    accessToken: string;
-    expiresIn: string;
-  };
-}
+import type { AuthResponse, LoginPayload, RegisterPayload } from '../interfaces/auth.interface';
 
 const authApi = {
   login(payload: LoginPayload): Promise<AuthResponse> {

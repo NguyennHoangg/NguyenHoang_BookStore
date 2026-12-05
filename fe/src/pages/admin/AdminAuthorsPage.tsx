@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react";
-import { authorSeeds, buildId, type Author } from "./admin.data";
+import { authorSeeds, buildId } from "./admin.data";
+import type { Author } from "../../interfaces/admin.interface";
 
 const empty = { name: "", country: "", birthYear: "", bookCount: "" };
 const card: React.CSSProperties = { background: "#fff", borderRadius: 14, border: "1px solid #ece9e2", boxShadow: "0 1px 4px rgba(0,0,0,0.04)" };

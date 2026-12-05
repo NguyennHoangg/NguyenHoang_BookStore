@@ -1,4 +1,5 @@
-import userApi, {type Reviews } from "../api/user.api";
+import userApi from "../api/user.api";
+import type { Reviews } from "../interfaces/user.interface";
 import { useEffect, useState } from "react";
 
 export default function useUser() {

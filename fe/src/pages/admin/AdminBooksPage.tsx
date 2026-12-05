@@ -1,5 +1,6 @@
 import { useMemo, useState, type FormEvent } from "react";
-import { bookSeeds, buildId, currencyVnd, type ManagedBook } from "./admin.data";
+import { bookSeeds, buildId, currencyVnd } from "./admin.data";
+import type { ManagedBook } from "../../interfaces/admin.interface";
 
 const empty: { title: string; author: string; publisher: string; category: string; price: string; stock: string; status: ManagedBook["status"] } =
   { title: "", author: "", publisher: "", category: "", price: "", stock: "", status: "active" };

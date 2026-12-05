@@ -1,60 +1,11 @@
-export type OrderStatus = "pending" | "processing" | "shipping" | "delivered" | "cancelled";
-
-export interface AdminMetric {
-  label: string;
-  value: string;
-  trend: string;
-  trendUp: boolean;
-}
-
-export interface Customer {
-  id: string;
-  fullName: string;
-  email: string;
-  phone: string;
-  city: string;
-  totalOrders: number;
-  totalSpent: number;
-  status: "active" | "inactive";
-}
-
-export interface Order {
-  id: string;
-  customerName: string;
-  customerEmail: string;
-  itemCount: number;
-  amount: number;
-  createdAt: string;
-  status: OrderStatus;
-  paymentMethod: "cod" | "banking" | "card";
-}
-
-export interface ManagedBook {
-  id: string;
-  title: string;
-  author: string;
-  publisher: string;
-  category: string;
-  price: number;
-  stock: number;
-  status: "active" | "inactive";
-}
-
-export interface Author {
-  id: string;
-  name: string;
-  country: string;
-  birthYear: number;
-  bookCount: number;
-}
-
-export interface Publisher {
-  id: string;
-  name: string;
-  headquarters: string;
-  establishedYear: number;
-  publishedTitles: number;
-}
+import type {
+  AdminMetric,
+  Author,
+  Customer,
+  ManagedBook,
+  Order,
+  Publisher,
+} from "../../interfaces/admin.interface";
 
 export const dashboardMetrics: AdminMetric[] = [
   { label: "Doanh thu tháng", value: "342.500.000 VND", trend: "+12.4%", trendUp: true },

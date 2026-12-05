@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
-import { currencyVnd, orderSeeds, type OrderStatus } from "./admin.data";
+import { currencyVnd, orderSeeds } from "./admin.data";
+import type { OrderStatus } from "../../interfaces/admin.interface";
 
 const statusCfg: Record<OrderStatus, { bg: string; color: string; label: string }> = {
   pending:    { bg: "#fef3c7", color: "#92400e", label: "Chờ xử lý" },

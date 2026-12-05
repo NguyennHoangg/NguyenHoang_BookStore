@@ -3,7 +3,8 @@ import { useNavigate, useParams } from "react-router-dom";
 import { ShoppingCartIcon, ShoppingBagIcon, ChevronRightIcon } from "@heroicons/react/24/outline";
 import { StarIcon as StarSolid } from "@heroicons/react/24/solid";
 
-import bookApi, { type Book } from "../../api/book.api";
+import bookApi from "../../api/book.api";
+import type { Book } from "../../interfaces/book.interface";
 import formatPrice from "../../utils/format";
 import Layout from "../../components/layout/Layout";
 import Breadcrumbs from "../../components/common/Breadscrumbs";

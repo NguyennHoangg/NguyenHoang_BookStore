@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import bookApi from "../api/book.api";
-import type { Book } from "../api/book.api";
+import type { Book } from "../interfaces/book.interface";
 
 
 

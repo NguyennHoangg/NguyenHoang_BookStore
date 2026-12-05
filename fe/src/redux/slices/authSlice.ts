@@ -1,23 +1,5 @@
 import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
-
-export interface User {
-  id: string | number;
-  email: string;
-  fullName?: string;
-  role?: string;
-  dob?: Date | string;
-  gender?: boolean;
-  phone?: string;
-  address?: string;
-
-}
-
-interface AuthState {
-  user: User | null;
-  isLoading: boolean;
-  error: string | null;
-  isAuthenticated: boolean;
-}
+import type { AuthState, User } from '../../interfaces/auth.interface';
 
 const savedUser = localStorage.getItem('user');
 
